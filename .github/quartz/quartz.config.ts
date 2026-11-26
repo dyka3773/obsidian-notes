@@ -16,7 +16,7 @@ const config: QuartzConfig = {
       tagId: 'G-21037M996S' 
     },
     locale: "en-US",
-    baseUrl: "obsidian.irakliskonsoulas.site",
+    baseUrl: "obsidian.ikons.site",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {
