@@ -23,7 +23,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dailies/2026-10-08.md",
+                "file": "Dailies/2026-11-26.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -38,11 +38,23 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-10-08"
+              "title": "2026-11-26"
+            }
+          },
+          {
+            "id": "c389df6404a7a2e3",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.14.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.14.4"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -335,9 +347,10 @@
       "solo-rpg-toolkit:Solo RPG Toolkit": false
     }
   },
-  "active": "84fef482ac0afef0",
+  "active": "c389df6404a7a2e3",
   "lastOpenFiles": [
     "Dailies/2026-10-08.md",
+    "Dailies/2026-11-26.md",
     "Dailies/2026-10-03.md",
     "DnD/Shared Resources/Spells/Air Bubble.md",
     "DnD/Shared Resources/Spells/Pre-existing/A/Abi-Dalzim’s Horrid Wilting.md",
@@ -367,7 +380,6 @@
     "Dailies/2026-07-23.md",
     "DnD/Campaigns/Curse of Strahd/Party/Valyria.md",
     "DnD/Shared Resources/Monsters/Bed Dragon Wyrmling.md",
-    "Dailies/2026-07-17.md",
     "DnD/Campaigns/Episodic - Island Explorers/Adventures/_. Wild Sheep Chase/NPCs",
     "DnD/Campaigns/Episodic - Island Explorers/Adventures/_. Wild Sheep Chase",
     "DnD/Campaigns/Episodic - Island Explorers/Adventures",
