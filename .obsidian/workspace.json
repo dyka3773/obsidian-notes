@@ -16,45 +16,8 @@
               "icon": "skull",
               "title": "Combatant"
             }
-          },
-          {
-            "id": "84fef482ac0afef0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dailies/2026-11-26.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "2026-11-26"
-            }
-          },
-          {
-            "id": "c389df6404a7a2e3",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.14.4"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.14.4"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -245,7 +208,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 5
       },
       {
         "id": "29a106e995e55d1a",
@@ -325,8 +288,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 677.5,
-    "collapsed": true
+    "width": 677.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -347,10 +309,10 @@
       "solo-rpg-toolkit:Solo RPG Toolkit": false
     }
   },
-  "active": "c389df6404a7a2e3",
+  "active": "069f6dacbcb4e8cc",
   "lastOpenFiles": [
-    "Dailies/2026-10-08.md",
     "Dailies/2026-11-26.md",
+    "Dailies/2026-10-08.md",
     "Dailies/2026-10-03.md",
     "DnD/Shared Resources/Spells/Air Bubble.md",
     "DnD/Shared Resources/Spells/Pre-existing/A/Abi-Dalzim’s Horrid Wilting.md",
